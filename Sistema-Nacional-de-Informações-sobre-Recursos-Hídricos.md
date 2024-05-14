@@ -1,3 +1,5 @@
+[Sistema Nacional de Informações sobre Recursos Hídricos](https://www.snirh.gov.br/)
+
 # O que é o SNIRH?
 
 O Sistema Nacional de Informações sobre Recursos Hídricos (SNIRH) é um dos instrumentos de gestão previsto na Política Nacional de Recursos Hídricos, instituída pela [Lei nº 9.433, de 08 de Janeiro de 1997](http://www.planalto.gov.br/ccivil_03/Leis/L9433.htm), conhecida como Lei das Águas. Trata-se de um amplo sistema de coleta, tratamento, armazenamento e recuperação de informações sobre recursos hídricos, bem como fatores intervenientes para sua gestão.
